@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ballast-form-solver: FORM reliability solver for railway ballast bearing capacity"
+type: software
+version: 0.1.0
+date-released: 2026-12-14
+license: MIT
+authors:
+  - family-names: "FAMILY-NAME"
+    given-names: "GIVEN-NAMES"
+repository-code: "https://github.com/YOUR-USERNAME/ballast-form-solver"
+keywords:
+  - structural reliability
+  - FORM
+  - railway ballast
+  - bearing capacity
+  - Monte Carlo
